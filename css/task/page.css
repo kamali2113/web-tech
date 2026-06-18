@@ -1,0 +1,110 @@
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+         nav{
+            background-color: white;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            justify-content: space-between;
+            align-items: center;
+            text-transform: capitalize;
+            padding: 20px;
+            padding-left: 50px;
+        }
+        ul{
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+            list-style: none;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        nav > h2{
+            font-size: 25px;
+        }
+        nav > button{
+            background-color: brown;
+            color: white;
+            padding: 2px 2px;
+            font-size: 15px;
+            text-transform: capitalize;
+            border-radius: 5px;
+        }
+        .left{
+            background-color: white;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: top;
+            align-items: left;
+            padding-left: 90px;
+            padding-top: 150px;
+            position: relative;
+        }
+        .left > h1{
+            font-size: 50px;
+            font-family: cursive;
+            margin-bottom: 20px;
+
+            animation: moving 2s linear infinite;
+        }
+        @keyframes moving{
+            0%{
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            20%{
+                transform: translateY(0);
+                opacity: 1;
+            }
+            80%{
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100%{
+                transform: translateY(-50PX);
+                opacity: 0;
+            }
+        }
+        .left > p{
+            font-size: 20px;
+
+        }
+        .left > button{
+            width: 20%;
+            margin-top: 20px;
+            padding: 5px 5px;
+            border-radius: 10px;
+            background-color: brown;
+            color: white;
+            font-size: 20px;
+            text-transform: capitalize;
+        }
+         .circle > img{
+            height: 300px;
+            width: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: right;
+            border-radius: 50%;
+
+            position: absolute;
+            right: 100px;
+            left: 1px;
+        }
+        .circle{
+            background-color: brown;
+            height: 50%;
+            width: 23%;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: right;
+
+            position: absolute;
+            right: 310px;
+        }

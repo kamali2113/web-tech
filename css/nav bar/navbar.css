@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    background-color: brown;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ ul{
+    display: flex;
+    gap: 10px;
+    text-transform: uppercase;
+    list-style: none;
+}

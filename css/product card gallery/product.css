@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.product{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 20px;
+    text-shadow: 10PX 10PX 10px;
+}
+
+.card{
+    width: 300px;
+    height: 150px;
+    border: 2px solid black;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    padding: 3px 3px;
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 20px;
+    text-align: center;
+    box-shadow: 10px 10PX 20PX;
+}
+
+.card > h2{
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.card > p{
+    text-transform: lowercase;
+    padding: 10px 10px;
+}
+
+.card > h3{
+    text-align: center;
+}
+
+.card > button{
+    text-align: center;
+    background-color: blue;
+    width: 30%;
+    color: white;
+    display:inline-block;
+    border: 20PX;
+    cursor: pointer;
+}
+
+
+/* .card2{
+    width: 15%;
+    border: 2px solid black;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 3px 3px;
+}
+
+.card2 > h2{
+    text-align: center;
+}
+
+.card2 > h3{
+    text-align: center;
+}
+
+.card2 > button{
+    text-align: center;
+    background-color: blue;
+    width: 100%;
+    color: white;
+}
+
+.card3{
+    width: 15%;
+    border: 2px solid black;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 3px 3px;
+}
+
+.card3 > h2{
+    text-align: center;
+}
+
+.card3 > h3{
+    text-align: center;
+}
+
+.card3 > button{
+    text-align: center;
+    background-color: blue;
+    width: 100%;
+    color: white;
+}
+
+.card4{
+    width: 15%;
+    border: 2px solid black;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 3px 3px;
+}
+
+.card4 > h2{
+    text-align: center;
+}
+
+.card4 > h3{
+    text-align: center;
+}
+
+.card4 > button{
+    text-align: center;
+    background-color: blue;
+    width: 100%;
+    color: white;
+} */

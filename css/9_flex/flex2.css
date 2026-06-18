@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    background-color: white;
+    height: 100vh;
+    display: flex;
+}
+
+.outer > .left{
+    background-color: white;
+    flex-basis: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outer > .left > img{
+    height: 50%;
+}
+
+.outer > .right{
+    background-color: black;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.right > h3{
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.right > form{
+    background-color: white;
+    color: black;
+    width: 300px;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+.right > form > label{
+    display: block;
+}
+.right > form > input{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+.right > form > button{
+    display: block;
+    width: 100%;
+    background-color: aqua;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.right > footer > p{
+    color: white;
+    text-transform: lowercase;
+}
+
+.right > footer > a{
+    color: skyblue;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+

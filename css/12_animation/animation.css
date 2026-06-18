@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    background: linear-gradient(black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outer > .card1{
+    height: 300px;
+    width: 400px;
+    background: linear-gradient(red,orange);
+    animation: movingbox 2s ease-in infinite alternate;
+}
+
+.outer2{
+    height: 100vh;
+    background: linear-gradient(red,white);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.outer2 > .card2{
+    height: 300px;
+    width: 400px;
+    background-color: black;
+    animation: rotatebox 2s ease-in infinite;
+}
+
+@keyframes movingbox{
+    from{
+    }
+    to{
+        transform: translate(-400px);
+        background: linear-gradient(blue,skyblue);
+        border-radius: 50%;
+    }
+}
+
+.outer2 > .card3{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes rotatebox{
+    from{
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.card3 > .circle{
+    height: 150px;
+    width: 150px;
+    border-bottom: 3px solid black;
+    border-radius: 50%;
+    animation: rotatebox 3s linear infinite;
+}

@@ -1,0 +1,50 @@
+.card1{
+    background-color: aquamarine;
+    height: 200px;
+    width: 300px;
+}
+
+.card2{
+    background-color: blanchedalmond;
+    height: 200px;
+    width: 300px;
+}
+
+.card1 h1{
+    color: blue;
+}
+
+.card2 h1{
+    color: brown;
+    text-align: center;
+}
+
+.card3{
+    background-color: blueviolet;
+    height: 300px;
+    width: 400px;
+}
+
+.card3 .box{
+    background-color: beige;
+    height: 180px;
+    width: 200px;
+}
+
+.card3 h2{
+    color: rgb(210, 207, 30);
+}
+
+.card3 > .box > h2{
+    color: cadetblue;
+    text-align: center;
+    text-decoration: underline;
+}
+
+ul > #l3{
+    font-size: 25px;
+}
+
+ul > #l3 ~ li{
+   background-color: burlywood;
+}

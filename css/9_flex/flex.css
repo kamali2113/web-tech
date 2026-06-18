@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inner{
+    height: 600px;
+    width: 700px;
+    border: 2px solid red;
+    
+    display: flex;
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+
+     justify-content: center; 
+    /* justify-content: flex-start; */
+    /* justify-content: flex-end; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.inner > .box{
+    height: 80px;
+    width: 90px;
+    border: 2px solid black;
+}

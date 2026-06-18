@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .outer{
+            height: 100vh;
+            background: linear-gradient(green,lightgreen);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .inner{
+            height: 300px;
+            width: 300px;
+            background-color: white;
+            border-radius: 20px;
+
+            position: relative;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .inner > img{
+            height: 40%;
+            width: 40%;
+            border-radius: 50%;
+            position: absolute;
+            top: -60px;
+            right: 30%;
+        }
+        .inner > h1{
+            text-transform: capitalize;
+            animation: movingup 2s ease-in-out infinite;
+        }
+        .inner > p{
+            font-size: 20px;
+            font-family: cursive;
+            text-align: center;
+        }
+        @keyframes movingup{
+            0%{
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            20%{
+                transform: translateY(0);
+                opacity: 1;
+            }
+            80%{
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100%{
+                transform: translateY(-50PX);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <img src="./sai pallavi.webp" alt="">
+            <h1>text animation</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+    </div>
+</body>
+</html>

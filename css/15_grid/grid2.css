@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px calc(100vh - 200px) 100px  ;
+}
+nav{
+    border: 2px solid black;
+    grid-column: span 2;
+}
+.right{
+    border: 2px solid black;
+}
+.left{
+    border: 2px solid black;
+}
+footer{
+    border: 2px solid black;
+    grid-column: span 2;
+}

@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.box1{
+    background-color: gold;
+    height: 30vh;
+    width: 100vh;
+}
+
+.box2{
+    background-color: rgb(9, 58, 27);
+    height: 300px;
+    width: 500px;
+}
+
+.box2 > .box3{
+    background-color: rgb(220, 118, 0);
+    /* height: 150px;
+    width: 200px; */
+    height: 50%;
+    width: 50%;
+}
+
+.circle{
+    height: 200px;
+    width: 200px;
+    background-color: forestgreen;
+    border-radius: 50%;
+}
+
+.box4{
+    background-color: darkgoldenrod;
+    height: 400px;
+
+    padding-left: 40px;
+    margin-left: 20px;
+
+    /* font-size: 25px; */
+    font-size: 2em;
+}
+
+.box4 > .box5{
+    height: 60%;
+    width: 70%;
+    background-color: rgb(9, 58, 27);
+
+    font-size: 2rem;
+}

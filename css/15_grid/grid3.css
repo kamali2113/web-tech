@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(to left bottom, black,red);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.inner{
+    height: 80%;
+    width: 80%;
+    /* background-color: white; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+.outer > h1{
+    color: white;
+    text-transform: capitalize;
+    cursor: pointer;
+    position: relative;
+
+    animation: movedown 1s ease-in infinite;
+}
+.inner > .box{
+    /* border: 2px solid white; */
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: white;
+    background-size: cover;
+    box-shadow: 1px 2px 3px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 50px;
+    text-transform: uppercase; 
+    text-shadow: 1px 2px 3px red; 
+    color: white;
+
+    cursor: pointer;
+    transition: all 1s ease-in;
+}
+.inner > .box:hover{
+    background-position: center;
+}
+.inner > #box1{
+    grid-row: span 2;
+    background-image: url(./mountains.jpg);
+}
+.inner > #box4{
+    grid-column:span 2 ;
+    background-image: url(./sunrise.jpg);
+}
+.inner > #box2{
+    background-image: url(./ocean.jpg);
+}
+.inner > #box3{
+    background-image: url(./sea.jpg);
+}
+.inner > #box5{
+    background-image: url(./spring.jpg);
+}
+.inner > #box6{
+    background-image: url(./sunflower.jpg);
+}
+.inner > #box7{
+    background-image: url(./garden.jpg);
+}
+.outer > h1::after{
+    content: "";
+    height: 2px;
+    width: 0%;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: all 1s ease-in ;
+}
+.outer > h1:hover::after{
+    width: 100%;
+}
+@keyframes movedown{
+    0%{
+        transform: translateY(-60px);
+        opacity: 0;
+    }
+     25%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+     50%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+     75%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+     100%{
+        transform: translateY(20px);
+        opacity: 0;
+    }
+}

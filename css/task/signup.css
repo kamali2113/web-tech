@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    background-color: skyblue;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outer > .inner{
+    background-color: white;
+    width: 300px;
+    padding: 20px 20px 10px;
+    text-transform: capitalize;
+}
+
+.inner > h2{
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner > h4{
+    text-transform: capitalize;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner > form > label{
+    display: block;
+}
+
+p{
+    text-transform: lowercase;
+}
+

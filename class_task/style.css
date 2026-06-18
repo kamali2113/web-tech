@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows: 400px 400px 400px;
+}
+.sec1{
+    background-image: url(./pic02.jpg);
+    height: 100%;
+}
+.sec1 > article{
+    background-color: #9cb9c5c7;
+    height: 100%;
+    transition: 2s;
+}
+.sec1 > article:hover{
+    background-color: transparent;
+}
+.sec2{
+    grid-column: span 2;
+    background-image: url(./pic03.jpg);
+}
+.sec3{
+    grid-column: span 2;
+    background-image: url(./pic04.jpg);
+}
+.sec4{
+    background-image: url(./pic05.jpg);
+}
+.sec5{
+    background-image: url(./pic06.jpg);
+}
+.sec6{
+    grid-column: span 2;
+    background-image: url(./banner.jpg);
+}

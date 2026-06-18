@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(to left,black,red);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 60%;
+    width: 30%;
+    background-color: white;
+    border-radius: 20px;
+}
+.circle{
+    height: 80px;
+    width: 80px;
+    background-color: red;
+    border-radius: 50%;
+
+    animation: movingbox 2s linear infinite;
+}
+@keyframes movingbox{
+    0%{
+        background-color: black;
+        transform: translate(0px,0px);
+    }
+    25%{
+        background-color: blue;
+        transform: translate(400px,0);
+    }
+    50%{
+        background-color: blueviolet;
+        transform: translate(400px,300px);
+    }
+    80%{
+        background-color: chocolate;
+        transform: translate(0px,300px);
+    }
+    
+}

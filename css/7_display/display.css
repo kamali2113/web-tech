@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 500px;
+    width: 800px;
+    background-color: violet;
+}
+
+.outer > .box{
+    height: 80px;
+    width: 100px;
+    border: 3px solid white;
+}
+
+.outer > #box1{
+    display: inline-block;
+}
+
+.outer > #box2{
+    display: inline-block;
+}
+
+.outer > #box3{
+    display: inline-block;
+}
+
+.card{
+    background-color:black ;
+    margin-top: 10px;
+    padding: 10px 10px 5px 5px;
+    border-radius: 30px;
+    border: 3px solid black;
+    width: 30%;
+}
+
+.card > button{
+    display: block;
+    width: 95%;
+    margin: 10px 10px 10px 10px;
+    border-radius: 10px;
+    letter-spacing: 2px;
+    background-color: orange;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 50px ;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 10px 5px 5px;
+    cursor: pointer;
+    color: white;
+    box-shadow: 2px 3px 3px white;
+}
+
+.card > button:hover{
+    background-color: red;
+}
+
+
+.virat{
+    background-color: red;
+    margin: 10px auto;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 20px solid red;
+    width: 30%;
+   text-align: center;
+}
+
+.virat > h1{
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 3px black;
+}
+
+.virat > h3{
+    color: white;
+    text-align: center;
+}
+
+.virat > h5{
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+.virat > button{
+    display: block;
+    background-color: black;
+    color: white;
+    width: 100%;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px 10px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.virat > img{
+    width: 150px;
+    border: 2px solid blanchedalmond;
+    border-radius: 50%;
+    background-color: white;
+}
+

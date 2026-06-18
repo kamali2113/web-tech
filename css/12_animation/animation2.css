@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    background: linear-gradient(skyblue);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outer > .inner{
+    height: 400px;
+    width: 400px;
+    border: 3px solid black;
+    border-radius: 50%;
+
+    animation: rotateOrbit 2s linear infinite;
+}
+
+.inner > .circle{
+    height: 100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+}
+
+@keyframes rotateOrbit{
+    from{
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

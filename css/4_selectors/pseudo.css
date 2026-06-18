@@ -1,0 +1,104 @@
+.box1{
+    background-color: blue;
+}
+
+.box1 > p{
+    font-size: 20px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.box1 > h2{
+    text-align: center;
+    text-transform: capitalize;
+    color: aquamarine;
+    letter-spacing: 2px;
+    
+}
+
+.box1 > button:hover{
+    background-color: blueviolet;
+    color: beige;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.box1 > button:active{
+    background-color: brown;
+}
+
+.box1 > ol > li{
+    font-size: 18px;
+    color: chocolate;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.box1 > ol > li:nth-child(4){
+    color: rgb(63, 1, 116);
+}
+
+.box1 > ol > li:nth-child(2n){
+    background-color: chartreuse;
+}
+
+.box1 > ol > li:nth-child(2n + 1){
+    background-color: darkslategrey;
+}
+
+.box2 > p:nth-child(2){
+    background-color: greenyellow;
+}
+
+.box2 > h1:nth-child(4){
+    background-color: hotpink;
+}
+
+.box1 > ol > li:hover{
+    background-color: rgb(232, 30, 30);
+}
+
+.box3 > h1{
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 5px 10px 9px;
+}
+
+.box3 > p{
+    text-indent: 100px;
+}
+
+.box3 > p::first-letter{
+    font-size: 30px;
+    font-style: italic;
+}
+
+.box3 > p::first-line{
+    font-weight: bold;
+}
+
+.box3 > h1::after{
+    content: "******";
+    color: brown;
+}
+
+.box3 > h1::before{
+    content: "*****";
+    color: rgb(18, 92, 157);
+}
+
+.box3 > p::selection{
+    background-color: cornflowerblue;
+}
+
+.box3 > ul > li::marker{
+    color: aquamarine;
+}
+
+.box3 > ul > li:nth-child(2n)::marker{
+    color: blueviolet;
+}
+
+form > input[type="password"]{
+    background-color: darkgreen;
+}

@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(blue, grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer > .inner{
+    height: 90%;
+    width: 90%;
+    background-color: white;
+
+    position: relative;
+}
+
+.inner > #box1{
+    height: 60px;
+    width: 70px;
+    background-color: rgb(5, 84, 84);
+
+    /* position: relative;
+    top: 20px;
+    right: 20px; */
+
+    position: absolute;
+    top: 0px;
+    right: 0px;
+
+}
+.inner > #box2{
+    height: 70px;
+    width: 80px;
+    background-color: rgb(204, 229, 15);
+
+    /* position: relative;
+    left: 20px; */
+
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.inner > #box3{
+    height: 80px;
+    width: 90px;
+    background-color: rgb(5, 82, 15);
+
+    /* position: relative;
+    left: 40px;
+    bottom: 20px; */
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.inner > #box4{
+    height: 90px;
+    width: 100px;
+    background-color: rgb(174, 0, 255);
+
+    /* position: relative;
+    left: 60px;
+    bottom: 40px; */
+    
+    /* position: absolute;
+    right: 20px; */
+}
+.inner > #box5{
+    height: 100px;
+    width: 110px;
+    background-color: rgb(255, 0, 43);
+
+    /* position: relative;
+    left: 80px;
+    bottom: 60px; */
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+.inner > .box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 1px 2px 3px black;
+}

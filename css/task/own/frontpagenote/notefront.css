@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background-color: black;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    position: relative;
+}
+.top{
+    height: 60%;
+    width: 30%;
+    background-color: grey;
+}
+nav{
+    height: 5px;
+    width: 100%;
+    border: 30px solid gray;
+    box-shadow: 0px 2px 0px white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav > img{
+    height: 70px;
+    top: 5%;
+}
+nav > h1{
+    text-transform: capitalize;
+}
+.image > img{
+    height: 200px;
+    position: absolute;
+    top: 35%;
+    left: 45%;
+}
+.bottom{
+    height: 60%;
+    width: 30%;
+    background-color: skyblue;
+}
+
+
